@@ -2,7 +2,7 @@
 
 A small 1D convolutional neural network that classifies heartbeats from a single ECG lead, built to fit on low-cost microcontrollers. It follows the AAMI EC57 standard, is tested only on patients it never saw during training, and is compressed to 8-bit integers for deployment.
 
-The accompanying paper has been submitted to IEEE CONECCT 2027. Its LaTeX source is in `report/`.
+The LaTeX source of the project report is in `report/`.
 
 Authors: Nabarun Dey, Jerome Varghese, S. Durgaprasad (Manipal Institute of Technology)
 
